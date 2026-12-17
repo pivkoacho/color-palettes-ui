@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Коллекция цветовых палитр</title>
+</head>
+<body>
+  <div id="app">
+    <h1>Коллекция цветовых палитр</h1>
+    <p class="info">Клиент для сервера из ЛР №6. Укажите адрес API и работайте с палитрами.</p>
+
+    <section class="server-box">
+      <h2>Адрес сервера API</h2>
+      <div class="row">
+        <input id="server-url" type="text" placeholder="localhost:8000 или http://localhost:8000" />
+        <button id="btn-connect" type="button">Подключить и сохранить</button>
+      </div>
+      <p id="server-status" class="status">Сервер не подключён</p>
+    </section>
+
+    <section id="main-ui" class="hidden">
+      <div class="row">
+        <button id="btn-demo" type="button">Создать демо-палитру</button>
+        <button id="btn-refresh" type="button">Обновить список</button>
+        <input id="search" type="text" placeholder="Поиск..." />
+      </div>
+
+      <h2>Новая палитра</h2>
+      <form id="form-create">
+        <p><label>Название<br /><input name="name" required /></label></p>
+        <p><label>Автор<br /><input name="author" required /></label></p>
+        <p><label>Описание<br /><textarea name="description" rows="2"></textarea></label></p>
+        <p><label>Теги (через запятую)<br /><input name="tags" placeholder="warm, pastel" /></label></p>
+        <p><label>Цвета #RRGGBB (через запятую)<br /><input name="colors" required placeholder="#FF5733, #33FF57" /></label></p>
+        <p><button type="submit">Создать</button></p>
+      </form>
+
+      <h2>Список палитр</h2>
+      <div id="list">Загрузка...</div>
+    </section>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
